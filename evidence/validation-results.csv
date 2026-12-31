@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,net_sales=699180.00; gross_profit=244662.88,net_sales=699180.00; gross_profit=244662.88,PASS,Expected: pipeline.py on the raw CSV. Observed: sum of Template columns D and E.
+T02,Missing or empty input,valid=0; reason=missing unit_price; margin=N/A,valid=0; reason=missing unit_price; margin=N/A,PASS,Synthetic one-row input in run_checks.py.
+T03,Constraint violation,valid=1; reason=invalid date; net_sales=200.00,valid=1; reason=invalid date; net_sales=200.00,PASS,Synthetic two-row input in run_checks.py.
